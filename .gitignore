@@ -1,0 +1,14 @@
+.env
+/proposal
+/report
+/results_deepseek
+/results_deepseek_contextual
+/results_deepseek_v2
+/results_deepseek_contextual_v2
+/results_llama_3.3_70B
+/results_llama_3.3_70B_contextual
+/results_llama_3.3_70B_v2
+/results_llama_3.3_70B_contextual_v2
+findings.md
+generate_results.ipynb
+
